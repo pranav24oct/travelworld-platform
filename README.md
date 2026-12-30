@@ -2,6 +2,20 @@
 
 A modern, responsive Travel and Tourism Platform built with **React**, **Tailwind CSS**, **Node.js**, **Express**, **MongoDB**, and **Leaflet / OpenStreetMap**, featuring server-side adapters for real-time Flights, Hotels, Indian Trains, Currency Conversion, Maps, Weather, Notifications, and Razorpay Payments.
 
+## Live Demo Video (Interviewer Walkthrough)
+
+![TravelWorld Demo Preview](docs/travelworld-demo.gif)
+
+- **Watch / Download Full HD MP4 (`1280×720`)**: [TravelWorld Demo Video (MP4)](docs/travelworld-demo.mp4) · [GitHub Release Asset (v1.0.0)](https://github.com/pranav24oct/travelworld-platform/releases/download/v1.0.0/travelworld-demo.mp4)
+- **Highlights shown**:
+  - `00:00` — Homepage hero search, popular destinations & group categories
+  - `00:20` — 20 curated destinations (10 India + 10 International) with filters
+  - `00:26` — Kashmir detail page with **live Open-Meteo 5-day weather forecast** & map
+  - `00:40` — 13 all-inclusive packages across 10 group styles
+  - `00:46` — Smart Trip Planner (`Delhi → Bali` day-by-day itinerary & expense breakdown)
+  - `00:53` — Live Flights, Indian Trains & Hotels provider adapter architecture
+  - `01:06` — Refunds & Support request/tracking workflow + Admin Console
+
 ## Key Features
 
 - **Discovery & Inspiration**: Homepage with hero search, **20 curated destinations** (10 India + 10 International), Best Places to Explore, Photo Gallery with lightbox, About Us, Contact Us (MongoDB enquiries), FAQs, and floating TravelWorld Assistant.
